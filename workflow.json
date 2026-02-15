@@ -1,0 +1,52 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Message",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "task_organizer_agent",
+        "type": "Agent",
+        "label": "Task Organizer Agent",
+        "nodeCategory": "agent",
+        "agent_id": "6992402f485a0fead6bae4c5"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Agent Response",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "task_organizer_agent"
+      },
+      {
+        "source": "task_organizer_agent",
+        "target": "output_node"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "6992402f485a0fead6bae4c5",
+      "name": "Task Organizer Agent",
+      "description": "Conversational assistant that interprets natural language to create, categorize, prioritize, update, and manage user tasks. Maintains task context through memory, suggests next actions, and provides structured task summaries on demand.",
+      "provider_id": "Anthropic",
+      "model": "claude-sonnet-4-5",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "agent_type": "json",
+      "has_tools": false,
+      "has_knowledge_base": false,
+      "has_voice": false,
+      "has_image_output": false,
+      "has_file_output": false
+    }
+  ]
+}

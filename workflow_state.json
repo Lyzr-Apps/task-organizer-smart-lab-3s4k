@@ -1,0 +1,15 @@
+{
+  "app_name": "TaskFlow - Agentic Task Organizer",
+  "agents": {
+    "task_organizer_agent": {
+      "agent_id": "6992402f485a0fead6bae4c5",
+      "name": "Task Organizer Agent",
+      "agent_type": "json",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5"
+    }
+  },
+  "primary_agent_id": "6992402f485a0fead6bae4c5",
+  "rag_ids": {},
+  "schedule_ids": {}
+}

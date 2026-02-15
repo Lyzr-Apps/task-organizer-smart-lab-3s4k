@@ -1,0 +1,13 @@
+{
+  "agent_name": "Task Organizer Agent",
+  "agent_id": "6992402f485a0fead6bae4c5",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "action": "string (add_tasks | update_task | delete_task | list_tasks | recommend | summary | general_chat)",
+    "message": "string",
+    "tasks": "array of {id, title, dueDate, priority, category, status}",
+    "summary": "object {totalTasks, completed, pending, inProgress}"
+  }
+}

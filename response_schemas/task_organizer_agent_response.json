@@ -1,0 +1,48 @@
+{
+  "agent_name": "Task Organizer Agent",
+  "agent_id": "6992402f485a0fead6bae4c5",
+  "description": "Conversational assistant that interprets natural language to create, categorize, prioritize, update, and manage user tasks. Maintains task context through memory, suggests next actions, and provides structured task summaries on demand.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "action": "string",
+    "message": "string",
+    "tasks": [
+      {
+        "id": "string",
+        "title": "string",
+        "dueDate": "string",
+        "priority": "string",
+        "category": "string",
+        "status": "string"
+      }
+    ],
+    "summary": {
+      "totalTasks": "number",
+      "completed": "number",
+      "pending": "number",
+      "inProgress": "number"
+    }
+  },
+  "example_response": {
+    "action": "sample string",
+    "message": "sample string",
+    "tasks": [
+      {
+        "id": "sample string",
+        "title": "sample string",
+        "dueDate": "sample string",
+        "priority": "sample string",
+        "category": "sample string",
+        "status": "sample string"
+      }
+    ],
+    "summary": {
+      "totalTasks": 0,
+      "completed": 0,
+      "pending": 0,
+      "inProgress": 0
+    }
+  }
+}
